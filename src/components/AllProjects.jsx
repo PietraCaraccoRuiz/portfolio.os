@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
 import { projects } from "../data/content.js";
-import { useSectionTracking } from "../hook/useSectionTracking.jsx";
+import { useSectionTracking } from "../hook/useSectionTracking.js";
 
 const projectVisuals = {
   ops: {

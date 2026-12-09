@@ -1,7 +1,7 @@
 import { Dashboard } from "./Dashboard.jsx";
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
-import { useSectionTracking } from "../hook/useSectionTracking.jsx";
+import { useSectionTracking } from "../hook/useSectionTracking.js";
 
 export function Hero({ onOpenPreview }) {
   const sectionRef = useSectionTracking("inicio_view");

@@ -1,6 +1,6 @@
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
-import { useSectionTracking } from "../hook/useSectionTracking.jsx";
+import { useSectionTracking } from "../hook/useSectionTracking.js";
 
 export function Testimonial() {
   const sectionRef = useSectionTracking("depoimento_view");

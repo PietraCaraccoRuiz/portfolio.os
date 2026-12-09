@@ -1,7 +1,7 @@
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
 import { stack } from "../data/content.js";
-import { useSectionTracking } from "../hook/useSectionTracking.jsx";
+import { useSectionTracking } from "../hook/useSectionTracking.js";
 
 export function StackBand() {
   const sectionRef = useSectionTracking("stack_view");

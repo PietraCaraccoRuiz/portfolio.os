@@ -2,7 +2,7 @@ import { BrandMark } from "./BrandMark.jsx";
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
 import { miniFeatures } from "../data/content.js";
-import { useSectionTracking } from "../hook/useSectionTracking.jsx";
+import { useSectionTracking } from "../hook/useSectionTracking.js";
 
 const featureIcons = {
   blue: <><circle cx="10" cy="9" r="3" /><path d="M4.5 19a5.5 5.5 0 0 1 11 0M18 5v5M15.5 7.5h5" /></>,
