@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
 import { projects } from "../data/content.js";
+import { useSectionTracking } from "../hook/useSectionTracking.jsx";
 
 const projectVisuals = {
   ops: {
@@ -22,6 +23,7 @@ const projectVisuals = {
 };
 
 export function AllProjects() {
+  const sectionRef = useSectionTracking("projetos_view");
   const projectEntries = Object.entries(projects);
   const [activeProject, setActiveProject] = useState(projectEntries[0][0]);
   const activeIndex = projectEntries.findIndex(([key]) => key === activeProject);
@@ -49,7 +51,7 @@ export function AllProjects() {
   }, []);
 
   return (
-    <section className="all-projects section-shell" id="projetos" aria-labelledby="todos-projetos">
+    <section ref={sectionRef} className="all-projects section-shell" id="projetos" aria-labelledby="todos-projetos">
       <Reveal className="all-projects-heading">
         <FadeText className="eyebrow">TODOS OS PROJETOS</FadeText>
         <FadeText as="h2" id="todos-projetos" className="kinetic-title">

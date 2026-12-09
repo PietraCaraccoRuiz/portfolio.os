@@ -1,10 +1,12 @@
 import { Dashboard } from "./Dashboard.jsx";
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
+import { useSectionTracking } from "../hook/useSectionTracking.jsx";
 
 export function Hero({ onOpenPreview }) {
+  const sectionRef = useSectionTracking("inicio_view");
   return (
-    <section className="hero-section section-shell">
+    <section ref={sectionRef} className="hero-section section-shell">
       <Reveal className="hero-copy">
         <FadeText className="eyebrow">PORTFÓLIO PARA PRODUTOS DIGITAIS</FadeText>
         <FadeText as="h1" className="kinetic-title">Transformo ideias em interfaces claras, úteis e prontas para crescer.</FadeText>

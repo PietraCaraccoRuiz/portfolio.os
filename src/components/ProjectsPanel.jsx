@@ -2,13 +2,15 @@ import { useState } from "react";
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
 import { projects } from "../data/content.js";
+import { useSectionTracking } from "../hook/useSectionTracking.jsx";
 
 export function ProjectsPanel() {
+  const sectionRef = useSectionTracking("painel_projetos_view");
   const [activeProject, setActiveProject] = useState("ops");
   const project = projects[activeProject];
 
   return (
-    <section className="product-panel section-shell" id="processo">
+    <section ref={sectionRef} className="product-panel section-shell" id="processo">
       <Reveal className="panel-board">
         <div className="panel-heading">
           <FadeText className="eyebrow">PROJETOS</FadeText>

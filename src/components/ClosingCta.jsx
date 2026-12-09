@@ -1,9 +1,11 @@
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
+import { useSectionTracking } from "../hook/useSectionTracking.jsx";
 
 export function ClosingCta() {
+  const sectionRef = useSectionTracking("processo_view");
   return (
-    <section className="closing-cta section-shell" id="processo">
+    <section ref={sectionRef} className="closing-cta section-shell" id="processo">
       <Reveal className="closing-copy">
         <FadeText as="h2">Do briefing solto até uma página com acabamento de produto.</FadeText>
       </Reveal>

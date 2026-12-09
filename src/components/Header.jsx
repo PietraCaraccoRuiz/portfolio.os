@@ -1,10 +1,7 @@
 import { useState } from "react";
 import { BrandMark } from "./BrandMark.jsx";
 import { navLinks } from "../data/content.js";
-
-export function trackEvent(eventName, parameters = {}) {
-  window.gtag?.("event", eventName, parameters);
-}
+import { trackEvent } from "../services/analytics.js";
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);

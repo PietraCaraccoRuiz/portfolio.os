@@ -2,6 +2,7 @@ import { BrandMark } from "./BrandMark.jsx";
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
 import { miniFeatures } from "../data/content.js";
+import { useSectionTracking } from "../hook/useSectionTracking.jsx";
 
 const featureIcons = {
   blue: <><circle cx="10" cy="9" r="3" /><path d="M4.5 19a5.5 5.5 0 0 1 11 0M18 5v5M15.5 7.5h5" /></>,
@@ -10,6 +11,7 @@ const featureIcons = {
 };
 
 export function IntegrationMap() {
+  const sectionRef = useSectionTracking("sobre_view");
   const chips = [
     { label: "UX/UI", icon: <><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M3 9h18M9 9v12" /></> },
     { label: "React", icon: <><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none" /><ellipse cx="12" cy="12" rx="10" ry="4" /><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" /><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)" /></> },
@@ -18,7 +20,7 @@ export function IntegrationMap() {
   ];
 
   return (
-    <section className="integration-map section-shell" id="sobre">
+    <section ref={sectionRef} className="integration-map section-shell" id="sobre">
       <Reveal className="section-heading">
         <FadeText as="h2" className="kinetic-title">Uma experiência de portfólio que parece produto de verdade.</FadeText>
         <FadeText as="p">

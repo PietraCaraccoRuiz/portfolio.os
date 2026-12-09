@@ -1,9 +1,11 @@
 import { FadeText } from "./FadeText.jsx";
 import { Reveal } from "./Reveal.jsx";
+import { useSectionTracking } from "../hook/useSectionTracking.jsx";
 
 export function Testimonial() {
+  const sectionRef = useSectionTracking("depoimento_view");
   return (
-    <section className="testimonial section-shell">
+    <section ref={sectionRef} className="testimonial section-shell">
       <Reveal className="quote-card">
         <div className="avatar-card">
           <div className="avatar-photo" aria-hidden="true">EU</div>
